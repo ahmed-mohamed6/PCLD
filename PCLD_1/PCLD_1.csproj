@@ -1,0 +1,393 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{C9212FDA-126E-472E-B5FF-6F8194C7DDDE}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>PCLD_1</RootNamespace>
+    <AssemblyName>PCLD_1</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Appointments\frmAddNewAppointment.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Appointments\frmAddNewAppointment.Designer.cs">
+      <DependentUpon>frmAddNewAppointment.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Appointments\frmShowAllAppointments.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Appointments\frmShowAllAppointments.Designer.cs">
+      <DependentUpon>frmShowAllAppointments.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Courses\frmAddUpdateCourse.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Courses\frmAddUpdateCourse.Designer.cs">
+      <DependentUpon>frmAddUpdateCourse.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Courses\frmShowAllCourses.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Courses\frmShowAllCourses.Designer.cs">
+      <DependentUpon>frmShowAllCourses.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Courses\frmShowCourseInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Courses\frmShowCourseInfo.Designer.cs">
+      <DependentUpon>frmShowCourseInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmAddUpdateStudent.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmAddUpdateStudent.Designer.cs">
+      <DependentUpon>frmAddUpdateStudent.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmShowAllStudents.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmShowAllStudents.Designer.cs">
+      <DependentUpon>frmShowAllStudents.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Group\frmShowAppointmentsByGroupID.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Group\frmShowAppointmentsByGroupID.Designer.cs">
+      <DependentUpon>frmShowAppointmentsByGroupID.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Halls\frmAddUpdateHall.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Halls\frmAddUpdateHall.Designer.cs">
+      <DependentUpon>frmAddUpdateHall.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Halls\frmShowAllHalls.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Halls\frmShowAllHalls.Designer.cs">
+      <DependentUpon>frmShowAllHalls.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Halls\frmShowAppointmentsByHallID.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Halls\frmShowAppointmentsByHallID.Designer.cs">
+      <DependentUpon>frmShowAppointmentsByHallID.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Teachers\frmShowTeacherInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Teachers\frmShowTeacherInfo.Designer.cs">
+      <DependentUpon>frmShowTeacherInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Group\frmAddUpdateGroup.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Group\frmAddUpdateGroup.Designer.cs">
+      <DependentUpon>frmAddUpdateGroup.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Group\ctrlGroupCard.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Group\ctrlGroupCard.Designer.cs">
+      <DependentUpon>ctrlGroupCard.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Group\frmGroupInfo.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Group\frmGroupInfo.Designer.cs">
+      <DependentUpon>frmGroupInfo.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Group\frmGroups.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Group\frmGroups.Designer.cs">
+      <DependentUpon>frmGroups.cs</DependentUpon>
+    </Compile>
+    <Compile Include="frmStudents.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="frmStudents.Designer.cs">
+      <DependentUpon>frmStudents.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Group\frmShowAllGroups.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Group\frmShowAllGroups.Designer.cs">
+      <DependentUpon>frmShowAllGroups.cs</DependentUpon>
+    </Compile>
+    <Compile Include="MainMenu.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="MainMenu.Designer.cs">
+      <DependentUpon>MainMenu.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Teachers\frmAddUpdateTeacher.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Teachers\frmAddUpdateTeacher.Designer.cs">
+      <DependentUpon>frmAddUpdateTeacher.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Teachers\frmShowAllTeachers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Teachers\frmShowAllTeachers.Designer.cs">
+      <DependentUpon>frmShowAllTeachers.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Teachers\frmTeachers.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Teachers\frmTeachers.Designer.cs">
+      <DependentUpon>frmTeachers.cs</DependentUpon>
+    </Compile>
+    <EmbeddedResource Include="Appointments\frmAddNewAppointment.resx">
+      <DependentUpon>frmAddNewAppointment.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Appointments\frmShowAllAppointments.resx">
+      <DependentUpon>frmShowAllAppointments.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Courses\frmAddUpdateCourse.resx">
+      <DependentUpon>frmAddUpdateCourse.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Courses\frmShowAllCourses.resx">
+      <DependentUpon>frmShowAllCourses.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Courses\frmShowCourseInfo.resx">
+      <DependentUpon>frmShowCourseInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmAddUpdateStudent.resx">
+      <DependentUpon>frmAddUpdateStudent.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmShowAllStudents.resx">
+      <DependentUpon>frmShowAllStudents.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Group\frmShowAppointmentsByGroupID.resx">
+      <DependentUpon>frmShowAppointmentsByGroupID.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Halls\frmAddUpdateHall.resx">
+      <DependentUpon>frmAddUpdateHall.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Halls\frmShowAllHalls.resx">
+      <DependentUpon>frmShowAllHalls.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Halls\frmShowAppointmentsByHallID.resx">
+      <DependentUpon>frmShowAppointmentsByHallID.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Teachers\frmShowTeacherInfo.resx">
+      <DependentUpon>frmShowTeacherInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Group\frmAddUpdateGroup.resx">
+      <DependentUpon>frmAddUpdateGroup.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Group\ctrlGroupCard.resx">
+      <DependentUpon>ctrlGroupCard.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Group\frmGroupInfo.resx">
+      <DependentUpon>frmGroupInfo.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Group\frmGroups.resx">
+      <DependentUpon>frmGroups.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="frmStudents.resx">
+      <DependentUpon>frmStudents.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Group\frmShowAllGroups.resx">
+      <DependentUpon>frmShowAllGroups.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="MainMenu.resx">
+      <DependentUpon>MainMenu.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <EmbeddedResource Include="Teachers\frmAddUpdateTeacher.resx">
+      <DependentUpon>frmAddUpdateTeacher.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Teachers\frmShowAllTeachers.resx">
+      <DependentUpon>frmShowAllTeachers.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Teachers\frmTeachers.resx">
+      <DependentUpon>frmTeachers.cs</DependentUpon>
+    </EmbeddedResource>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\PCL_1_Business\PCL_1_Business.csproj">
+      <Project>{dba039aa-5cdf-4574-abd6-742545a9e9f7}</Project>
+      <Name>PCL_1_Business</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\language-learning.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mortarboard_505411.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\education_3079161.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\people-graduate-man.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\teacher.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\students.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\students %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\mentoring.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\school-1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\blackboard-abc.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\teacher1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\training-program.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\exam-pen.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\CloseBlack.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Close 32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\tool-pen-point-add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\symbol-delete.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\button-circle-add.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Save 32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Close 321.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\money-1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\clipart2981751.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Adehateacher.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\training.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Teacher %281%29.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Phone 32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Man 32.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\gender-female.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\gender-male.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\training-program1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\Adehateacher1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\courthouse_746811.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\training1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\teacherAdeha.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\teacherAdeha1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\schedule_3652191.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\clock_1584892.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\User 32 -2.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>
